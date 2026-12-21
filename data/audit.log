@@ -1,0 +1,27 @@
+2026-12-21 10:14:34 | student (STUDENT) | REGISTER | student S20260002
+2026-12-21 10:14:34 | rafiul (STUDENT) | REGISTER | student S20260003
+2026-12-21 10:14:34 | ayesha (STUDENT) | REGISTER | student S20260004
+2026-12-21 10:14:34 | nusrat (STUDENT) | REGISTER | student S20260005
+2026-12-21 10:14:34 | mahin (STUDENT) | REGISTER | student S20260006
+2026-12-21 10:14:34 | admin (ADMIN) | ADD_BOOK | Effective Java x3
+2026-12-21 10:14:34 | admin (ADMIN) | ADD_BOOK | Clean Code x2
+2026-12-21 10:14:34 | admin (ADMIN) | ADD_BOOK | Head First Design Patterns x2
+2026-12-21 10:14:34 | admin (ADMIN) | ADD_BOOK | Design Patterns x1
+2026-12-21 10:14:34 | admin (ADMIN) | ADD_BOOK | Java: The Complete Reference x4
+2026-12-21 10:14:34 | admin (ADMIN) | ADD_BOOK | Introduction to Algorithms x3
+2026-12-21 10:14:34 | admin (ADMIN) | ADD_BOOK | Algorithms x2
+2026-12-21 10:14:34 | admin (ADMIN) | ADD_BOOK | Operating System Concepts x3
+2026-12-21 10:14:34 | admin (ADMIN) | ADD_BOOK | Computer Networking x2
+2026-12-21 10:14:34 | admin (ADMIN) | ADD_BOOK | Database System Concepts x3
+2026-12-21 10:14:35 | admin (ADMIN) | ADD_BOOK | Database Systems x2
+2026-12-21 10:14:35 | admin (ADMIN) | ADD_BOOK | Artificial Intelligence: A Modern Approach x2
+2026-12-21 10:14:35 | admin (ADMIN) | ADD_BOOK | Hands-On Machine Learning x2
+2026-12-21 10:14:35 | admin (ADMIN) | ADD_BOOK | Discrete Mathematics and Its Applications x3
+2026-12-21 10:14:35 | admin (ADMIN) | ADD_BOOK | Advanced Engineering Mathematics x2
+2026-12-21 10:14:35 | admin (ADMIN) | ADD_BOOK | Software Engineering x2
+2026-12-21 10:14:35 | admin (ADMIN) | ADD_BOOK | Domain-Driven Design x1
+2026-12-21 10:14:35 | admin (ADMIN) | ADD_BOOK | Sapiens x2
+2026-12-21 10:14:35 | admin (ADMIN) | ADD_BOOK | The Great Gatsby x2
+2026-12-21 10:14:35 | admin (ADMIN) | ADD_BOOK | Crime and Punishment x1
+2026-12-21 10:14:35 | system | FINE_CREATED | fine #1 BDT 60.0
+2026-12-21 10:14:35 | student (STUDENT) | REQUEST | request #1 for Effective Java
